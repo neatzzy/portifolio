@@ -1,0 +1,13 @@
+title: Projetos
+description: Alguns projetos que desenvolvi na faculdade, em hackathons e por conta própria.
+links:
+  - label: Vamos conversar
+    icon: i-lucide-calendar
+    size: lg
+    color: neutral
+    target: _blank
+  - label: Email
+    icon: i-lucide-mail
+    size: lg
+    color: neutral
+    variant: ghost

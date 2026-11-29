@@ -1,0 +1,10 @@
+title: "Palquinho"
+description: "Home karaoke app. The host shows the queue on a big screen (Electron) and guests join from their phones with a room code and add songs to the queue."
+image: https://opengraph.githubassets.com/1/neatzzy/videoke-app
+url: https://palquinho-app-wine.vercel.app
+tags:
+  - "xt"
+  - "Electron"
+  - "Pusher"
+  - "Redis"
+date: 2026-01-01

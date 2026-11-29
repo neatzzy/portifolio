@@ -1,0 +1,94 @@
+seo:
+  title: Ciência de Dados e Desenvolvimento de Software
+  description: Portfólio de Élvis Miranda, estudante de Ciência da Computação na UnB e estagiário de Ciência de Dados no TCDF.
+title: Élvis Miranda
+description: Estudante de Ciência da Computação na UnB, estagiário de Ciência de Dados no TCDF e programador competitivo. Desenvolvo software e trabalho com dados.
+hero:
+  links:
+    - label: GitHub
+      icon: i-simple-icons-github
+      to: https://github.com/neatzzy
+      color: neutral
+      size: lg
+      target: _blank
+about:
+  title: Sobre mim
+  description: Curso Ciência da Computação na UnB (2024-2028), em Brasília. Já passei por backend, frontend e dados, e hoje trabalho principalmente com ciência de dados.
+experience:
+  title: Experiência
+  description: Onde trabalhei até agora.
+  items:
+    - date: "Out 2026 - Atual"
+      position: Estagiário de Ciência de Dados
+      company:
+        name: TCDF
+        url: https://www.tc.df.gov.br
+        logo: i-lucide-landmark
+        color: "#2563EB"
+    - date: "Jul 2026 - Out 2026"
+      position: Desenvolvedor Full Stack
+      company:
+        name: AZConeX
+        url: https://www.linkedin.com/in/elviscmjr/
+        logo: i-lucide-building-2
+        color: "#0EA5E9"
+    - date: "Out 2024 - Dez 2025"
+      position: Monitor de APC e Estruturas de Dados
+      company:
+        name: UnB
+        url: https://unb.br
+        logo: i-lucide-graduation-cap
+        color: "#16A34A"
+    - date: "Mar 2025 - Jul 2025"
+      position: Desenvolvedor Full Stack
+      company:
+        name: CJR (empresa júnior da UnB)
+        url: https://cjr.org.br
+        logo: i-lucide-code-xml
+        color: "#F59E0B"
+skills:
+  - title: Backend
+    items: [Node.js, NestJS, REST, PostgreSQL, SQL, Prisma, Java, .NET, Rails, Flask]
+  - title: Frontend
+    items: [React, Next.js, Nuxt, Vue, Tailwind CSS, TypeScript]
+  - title: Dados
+    items: [Python, Pandas, Airflow, Machine Learning, Classificação, Power BI]
+  - title: Fundamentos
+    items: [C, C++, Algoritmos]
+  - title: Ferramentas
+    items: [Git, GitLab, Linux, Figma, Scrum]
+  - title: Conquistas
+    items:
+      - 3º lugar no Hackathon PMI Student Club 2026
+      - Menção honrosa na Maratona SBC (Fase Zero)
+      - MOS Excel 2016
+      - Classic Expert (inglês)
+      - Codédex Python
+faq:
+  title: Perguntas frequentes
+  description: Respostas rápidas sobre mim e meu trabalho.
+  categories:
+    - title: Sobre mim
+      questions:
+        - label: Onde você estuda?
+          content: Curso Ciência da Computação na Universidade de Brasília (UnB), de março de 2024 a julho de 2028.
+        - label: Onde você mora?
+          content: Em Brasília-DF.
+        - label: Quais idiomas você fala?
+          content: Português nativo e inglês profissional.
+        - label: O que você faz fora do trabalho?
+          content: Programação competitiva e overclocking.
+    - title: Trabalho
+      questions:
+        - label: Com o que você trabalha hoje?
+          content: Sou estagiário de Ciência de Dados no TCDF desde outubro de 2026.
+        - label: Quais tecnologias você usa?
+          content: Em backend, Node.js, NestJS, PostgreSQL, Prisma, Java, .NET e Rails. Em frontend, React, Next.js e Nuxt. Em dados, Python, Pandas, Airflow e Power BI.
+        - label: Você tem experiência com desenvolvimento full stack?
+          content: Sim. Trabalhei como desenvolvedor full stack na CJR (Next.js, NestJS e Prisma) e na AZConeX (.NET, Nuxt, Python e Power Platform).
+        - label: Você tem experiência com ensino?
+          content: Fui monitor de Algoritmos e Programação de Computadores (APC) e de Estruturas de Dados na UnB, de outubro de 2024 a dezembro de 2025.
+    - title: Programação competitiva
+      questions:
+        - label: Você participa de competições?
+          content: Sim. Tenho menção honrosa na Maratona SBC de Programação (Fase Zero) e fiquei em 3º lugar no Hackathon PMI Student Club 2026.

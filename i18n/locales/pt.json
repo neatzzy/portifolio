@@ -1,0 +1,18 @@
+{
+  "nav": {
+    "home": "Início",
+    "projects": "Projetos",
+    "about": "Sobre"
+  },
+  "viewProject": "Ver projeto",
+  "available": "Aberto a oportunidades",
+  "unavailable": "Indisponível no momento",
+  "footerCredits": "Feito com Nuxt UI",
+  "skills": "Habilidades",
+  "notFoundTitle": "Página não encontrada",
+  "notFoundDescription": "Desculpe, não foi possível encontrar esta página.",
+  "backHome": "Voltar ao início",
+  "switchToLight": "Mudar para o modo claro",
+  "switchToDark": "Mudar para o modo escuro",
+  "avatarAlt": "Foto de Élvis"
+}

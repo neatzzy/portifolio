@@ -8,59 +8,37 @@ defineProps({
   }
 })
 
+const { t, locale, locales } = useI18n()
+const localePath = useLocalePath()
+
 useHead({
   htmlAttrs: {
-    lang: 'en'
+    lang: computed(() => locales.value.find(l => l.code === locale.value)?.language)
   }
 })
 
 useSeoMeta({
-  title: 'Page not found',
-  description: 'We are sorry but this page could not be found.'
+  title: t('notFoundTitle'),
+  description: t('notFoundDescription')
 })
-
-const [{ data: navigation }, { data: files }] = await Promise.all([
-  useAsyncData('navigation', () => {
-    return Promise.all([
-      queryCollectionNavigation('blog')
-    ])
-  }, {
-    transform: data => data.flat()
-  }),
-  useLazyAsyncData('search', () => {
-    return Promise.all([
-      queryCollectionSearchSections('blog')
-    ])
-  }, {
-    server: false,
-    transform: data => data.flat()
-  })
-])
 </script>
 
 <template>
   <div>
-    <AppHeader :links="navLinks" />
+    <AppHeader />
 
     <UMain>
       <UContainer>
         <UPage>
-          <UError :error="error" />
+          <UError
+            :error="error"
+            :clear="{ to: localePath('/'), label: t('backHome') }"
+          />
         </UPage>
       </UContainer>
     </UMain>
 
     <AppFooter />
-
-    <ClientOnly>
-      <LazyUContentSearch
-        :files="files"
-        shortcut="meta_k"
-        :navigation="navigation"
-        :links="navLinks"
-        :fuse="{ resultLimit: 42 }"
-      />
-    </ClientOnly>
 
     <UToaster />
   </div>

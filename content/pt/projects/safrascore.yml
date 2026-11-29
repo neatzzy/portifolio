@@ -1,0 +1,10 @@
+title: "SafraScore"
+description: "Projeto em equipe do Hackathon PMI-DF 2026 (3º lugar). Antecipa o risco de crédito rural cruzando dados de clima (ONI/NOAA, CONAB, INMET) com preços de commodities (CEPEA, ZARC)."
+image: https://opengraph.githubassets.com/1/neatzzy/SafraScore
+url: https://safrascore.vercel.app
+tags:
+  - Dados
+  - Clima
+  - Crédito rural
+  - Hackathon
+date: 2026-01-01

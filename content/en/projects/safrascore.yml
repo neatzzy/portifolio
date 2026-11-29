@@ -1,0 +1,10 @@
+title: "SafraScore"
+description: "Built with my team (Krill Tech) at the PMI-DF 2026 Hackathon, where we placed 3rd. It anticipates rural credit risk by combining climate data (ONI/NOAA, CONAB, INMET) with commodity prices (CEPEA, ZARC)."
+image: https://opengraph.githubassets.com/1/neatzzy/SafraScore
+url: https://safrascore.vercel.app
+tags:
+  - "dos"
+  - "Climate"
+  - "Rural credit"
+  - "Hackathon"
+date: 2026-01-01

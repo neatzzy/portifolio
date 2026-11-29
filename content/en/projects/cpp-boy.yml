@@ -1,0 +1,9 @@
+title: "cpp_boy"
+description: "A Game Boy (DMG) emulator written in C++23 with SDL2. The CPU passes the Blargg cpu_instrs tests, and it includes the PPU, MBC1/MBC5 cartridges and 4-channel audio."
+image: https://opengraph.githubassets.com/1/neatzzy/cpp_boy
+url: https://github.com/neatzzy/cpp_boy
+tags:
+  - "+"
+  - "SDL2"
+  - "Emulation"
+date: 2026-01-01

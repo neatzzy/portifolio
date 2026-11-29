@@ -1,5 +1,7 @@
 <script setup lang="ts">
 const { footer } = useAppConfig()
+const { t } = useI18n()
+const year = useState('year', () => new Date().getFullYear())
 </script>
 
 <template>
@@ -8,7 +10,7 @@ const { footer } = useAppConfig()
     :ui="{ left: 'text-muted text-xs' }"
   >
     <template #left>
-      {{ footer.credits }}
+      {{ t('footerCredits') }} • © {{ year }}
     </template>
 
     <template #right>

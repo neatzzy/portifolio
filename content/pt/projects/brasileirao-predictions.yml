@@ -1,0 +1,10 @@
+title: "Brasileirão Predictions"
+description: "Prevê vitória, empate ou derrota do mandante no Brasileirão com Random Forest e XGBoost, treinados com dados do Kaggle de 2003 a 2025. A interface é feita em Streamlit."
+image: https://opengraph.githubassets.com/1/neatzzy/brasileirao-predictions
+url: https://github.com/neatzzy/brasileirao-predictions
+tags:
+  - Python
+  - Machine Learning
+  - XGBoost
+  - Streamlit
+date: 2026-01-01

@@ -1,0 +1,9 @@
+title: "Droid Defender"
+description: "Maze game written in RISC-V Assembly: 320x240 bitmap display, MIDI sound, 2 levels, 4 enemies with different AI behaviors and a HUD."
+image: https://opengraph.githubassets.com/1/neatzzy/Proj-ISC-DroidDefender
+url: https://github.com/neatzzy/Proj-ISC-DroidDefender
+tags:
+  - "sembly"
+  - "RISC-V"
+  - "Games"
+date: 2024-01-01

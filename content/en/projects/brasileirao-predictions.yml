@@ -1,0 +1,10 @@
+title: "Brasileirão Predictions"
+description: "Predicts whether the home team wins, draws or loses in the Brasileirão, using Random Forest and XGBoost trained on a Kaggle dataset (2003-2025), with a Streamlit interface."
+image: https://opengraph.githubassets.com/1/neatzzy/brasileirao-predictions
+url: https://github.com/neatzzy/brasileirao-predictions
+tags:
+  - "thon"
+  - "Machine Learning"
+  - "XGBoost"
+  - "Streamlit"
+date: 2026-01-01

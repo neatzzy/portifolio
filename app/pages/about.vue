@@ -1,6 +1,8 @@
 <script setup lang="ts">
-const { data: page } = await useAsyncData('about', () => {
-  return queryCollection('about').first()
+const { locale, t } = useI18n()
+
+const { data: page } = await useAsyncData(() => `about-${locale.value}`, () => {
+  return queryCollection('about').path(`/${locale.value}/about`).first()
 })
 if (!page.value) {
   throw createError({
@@ -37,7 +39,7 @@ useSeoMeta({
         class="sm:rotate-4 size-36 rounded-lg ring ring-default ring-offset-3 ring-offset-(--ui-bg)"
         :light="global.picture?.light!"
         :dark="global.picture?.dark!"
-        :alt="global.picture?.alt!"
+        :alt="t('avatarAlt', global.picture?.alt ?? '')"
       />
     </UPageHero>
     <UPageSection

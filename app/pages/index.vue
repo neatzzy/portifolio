@@ -1,6 +1,8 @@
 <script setup lang="ts">
-const { data: page } = await useAsyncData('index', () => {
-  return queryCollection('index').first()
+const { locale } = useI18n()
+
+const { data: page } = await useAsyncData(() => `index-${locale.value}`, () => {
+  return queryCollection('index').path(`/${locale.value}`).first()
 })
 if (!page.value) {
   throw createError({
@@ -29,8 +31,7 @@ useSeoMeta({
       <LandingAbout :page />
       <LandingWorkExperience :page />
     </UPageSection>
-    <LandingBlog :page />
-    <LandingTestimonials :page />
+    <LandingSkills :page />
     <LandingFAQ :page />
   </UPage>
 </template>

@@ -1,0 +1,10 @@
+title: "PyP2p"
+description: "Chat P2P com servidor rendezvous, conexões TCP persistentes e protocolo próprio (HELLO, PING, SEND, PUB). Suporta mensagens unicast, por namespace e broadcast."
+image: https://opengraph.githubassets.com/1/neatzzy/chat-p2p
+url: https://github.com/neatzzy/chat-p2p
+tags:
+  - Python
+  - Redes
+  - TCP
+  - P2P
+date: 2025-01-01

@@ -1,0 +1,9 @@
+title: "Droid Defender"
+description: "Jogo de labirinto em Assembly RISC-V, com bitmap 320x240, música MIDI, 2 fases, 4 inimigos com comportamentos distintos e HUD."
+image: https://opengraph.githubassets.com/1/neatzzy/Proj-ISC-DroidDefender
+url: https://github.com/neatzzy/Proj-ISC-DroidDefender
+tags:
+  - Assembly
+  - RISC-V
+  - Jogos
+date: 2024-01-01

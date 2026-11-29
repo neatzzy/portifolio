@@ -1,0 +1,10 @@
+title: Projects
+description: Things I built for courses, hackathons and on my own.
+links:
+  - label: "Let's talk"
+    icon: i-lucide-calendar
+    color: neutral
+  - label: Email
+    icon: i-lucide-mail
+    color: neutral
+    variant: subtle

@@ -1,0 +1,10 @@
+title: "Palquinho"
+description: "Karaokê caseiro: o telão roda num app Electron no anfitrião e os convidados entram na fila pelo celular usando um código de sala. Feito com Nuxt 4, Pusher, Upstash Redis e a API do YouTube."
+image: https://opengraph.githubassets.com/1/neatzzy/videoke-app
+url: https://palquinho-app-wine.vercel.app
+tags:
+  - Nuxt
+  - Electron
+  - Pusher
+  - Redis
+date: 2026-01-01

@@ -1,6 +1,8 @@
 <script setup lang="ts">
-const { data: page } = await useAsyncData('projects-page', () => {
-  return queryCollection('pages').path('/projects').first()
+const { locale, t } = useI18n()
+
+const { data: page } = await useAsyncData(() => `projects-page-${locale.value}`, () => {
+  return queryCollection('pages').path(`/${locale.value}/projects`).first()
 })
 if (!page.value) {
   throw createError({
@@ -10,8 +12,8 @@ if (!page.value) {
   })
 }
 
-const { data: projects } = await useAsyncData('projects', () => {
-  return queryCollection('projects').all()
+const { data: projects } = await useAsyncData(() => `projects-${locale.value}`, () => {
+  return queryCollection('projects').where('stem', 'LIKE', `${locale.value}/%`).order('date', 'DESC').all()
 })
 
 const { global } = useAppConfig()
@@ -88,7 +90,7 @@ useSeoMeta({
               :to="project.url"
               class="text-sm text-primary flex items-center"
             >
-              View Project
+              {{ t('viewProject') }}
               <UIcon
                 name="i-lucide-arrow-right"
                 class="size-4 text-primary transition-all opacity-0 group-hover:translate-x-1 group-hover:opacity-100"
@@ -98,6 +100,7 @@ useSeoMeta({
           <img
             :src="project.image"
             :alt="project.title"
+            loading="lazy"
             class="object-cover w-full h-48 rounded-lg"
           >
         </UPageCard>

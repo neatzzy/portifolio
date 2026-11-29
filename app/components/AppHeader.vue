@@ -1,9 +1,15 @@
 <script setup lang="ts">
-import type { NavigationMenuItem } from '@nuxt/ui'
+const { t, locale, locales } = useI18n()
+const localePath = useLocalePath()
+const switchLocalePath = useSwitchLocalePath()
 
-defineProps<{
-  links: NavigationMenuItem[]
-}>()
+const links = computed(() => [
+  { label: t('nav.home'), icon: 'i-lucide-home', to: localePath('/') },
+  { label: t('nav.projects'), icon: 'i-lucide-folder', to: localePath('/projects') },
+  { label: t('nav.about'), icon: 'i-lucide-user', to: localePath('/about') }
+])
+
+const otherLocale = computed(() => locales.value.find(l => l.code !== locale.value)!)
 </script>
 
 <template>
@@ -19,6 +25,16 @@ defineProps<{
       }"
     >
       <template #list-trailing>
+        <UButton
+          :to="switchLocalePath(otherLocale.code)"
+          :label="otherLocale.code.toUpperCase()"
+          :aria-label="`${otherLocale.code.toUpperCase()} - ${otherLocale.code === 'en' ? 'English' : 'Português'}`"
+          :lang="otherLocale.language"
+          :hreflang="otherLocale.language"
+          color="neutral"
+          variant="ghost"
+          size="sm"
+        />
         <ColorModeButton />
       </template>
     </UNavigationMenu>

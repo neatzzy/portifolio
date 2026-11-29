@@ -1,0 +1,91 @@
+seo:
+  title: Software Engineer and Data Science Intern
+  description: Computer Science student at UnB, data science intern at TCDF and competitive programmer. Projects, experience and skills.
+title: Élvis Miranda
+description: Computer Science student at UnB, data science intern at TCDF, competitive programmer and software engineer.
+hero:
+  links:
+    - label: GitHub
+      icon: i-simple-icons-github
+      to: https://github.com/neatzzy
+      color: neutral
+      target: _blank
+about:
+  title: About me
+  description: I study Computer Science at UnB and work with data and software. I write backends, frontends and data pipelines, and I like competitive programming.
+experience:
+  title: Experience
+  description: Where I've worked so far.
+  items:
+    - date: "Oct 2026 - Present"
+      position: Data Scientist Intern
+      company:
+        name: TCDF
+        url: https://tc.df.gov.br
+        logo: i-lucide-landmark
+        color: "#2563EB"
+    - date: "Jul 2026 - Oct 2026"
+      position: Full Stack Developer
+      company:
+        name: AZConeX
+        url: https://www.linkedin.com/in/elviscmjr/
+        logo: i-lucide-building-2
+        color: "#7C3AED"
+    - date: "Oct 2024 - Dec 2025"
+      position: Teaching Assistant, APC and Data Structures
+      company:
+        name: UnB
+        url: https://unb.br
+        logo: i-lucide-graduation-cap
+        color: "#16A34A"
+    - date: "Mar 2025 - Jul 2025"
+      position: Full Stack Developer
+      company:
+        name: CJR (UnB junior company)
+        url: https://cjr.org.br
+        logo: i-lucide-code
+        color: "#EA580C"
+skills:
+  - title: Backend
+    items: [Node.js, NestJS, REST, PostgreSQL, SQL, Prisma, Java, .NET, Rails, Flask]
+  - title: Frontend
+    items: [React, Next.js, Nuxt, Vue, Tailwind, TypeScript]
+  - title: Data
+    items: [Python, Pandas, Airflow, "ML and classification", Power BI]
+  - title: Fundamentals
+    items: ["C", "C++", Algorithms]
+  - title: Tools
+    items: [Git, GitLab, Linux, Figma, Scrum]
+  - title: Achievements
+    items:
+      - 3rd place, PMI Student Club Hackathon 2026
+      - Honorable mention, SBC Marathon (Phase Zero)
+      - MOS Excel 2016
+      - Classic Expert, English
+      - Codédex Python
+faq:
+  title: FAQ
+  description: Quick answers about my background.
+  categories:
+    - title: Background
+      questions:
+        - label: What do you study?
+          content: Computer Science at the University of Brasília (UnB), from March 2024 to July 2028 (expected).
+        - label: Where are you based?
+          content: Brasília, Brazil.
+        - label: What languages do you speak?
+          content: Portuguese (native) and English (professional).
+    - title: Work
+      questions:
+        - label: What do you do now?
+          content: I'm a data science intern at TCDF, since October 2026.
+        - label: Which technologies do you use most?
+          content: Python and SQL for data work, plus Node.js/NestJS, .NET, Nuxt, React and Next.js for web development. I also write C and C++.
+        - label: Do you have teaching experience?
+          content: Yes. I was a teaching assistant for APC (Computer Programming) and Data Structures at UnB from October 2024 to December 2025.
+    - title: Programming
+      questions:
+        - label: Do you do competitive programming?
+          content: Yes. I earned an honorable mention in the SBC Marathon (Phase Zero).
+        - label: What hackathons have you taken part in?
+          content: The PMI Student Club Hackathon 2026, where my team (Krill Tech) placed 3rd with SafraScore.
