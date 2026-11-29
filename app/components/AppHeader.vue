@@ -26,7 +26,7 @@ const otherLocale = computed(() => locales.value.find(l => l.code !== locale.val
     >
       <template #list-trailing>
         <UButton
-          :to="switchLocalePath(otherLocale.code)"
+          :to="switchLocalePath(otherLocale.code) || localePath('/', otherLocale.code)"
           :label="otherLocale.code.toUpperCase()"
           :aria-label="`${otherLocale.code.toUpperCase()} - ${otherLocale.code === 'en' ? 'English' : 'Português'}`"
           :lang="otherLocale.language"

@@ -21,7 +21,7 @@ experience:
       position: Data Scientist Intern
       company:
         name: TCDF
-        url: https://tc.df.gov.br
+        url: https://www.tc.df.gov.br
         logo: i-lucide-landmark
         color: "#2563EB"
     - date: "Jul 2026 - Oct 2026"
@@ -41,7 +41,7 @@ experience:
     - date: "Mar 2025 - Jul 2025"
       position: Full Stack Developer
       company:
-        name: CJR (UnB junior company)
+        name: CJR
         url: https://cjr.org.br
         logo: i-lucide-code
         color: "#EA580C"

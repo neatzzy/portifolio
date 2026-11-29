@@ -22,7 +22,7 @@ defineProps<{
           :key="group.title"
           class="flex flex-col gap-2"
         >
-          <p class="text-sm text-muted">
+          <p class="text-sm text-muted text-left">
             {{ group.title }}
           </p>
           <div class="flex flex-wrap gap-2">
@@ -32,6 +32,8 @@ defineProps<{
               :label="item"
               color="neutral"
               variant="subtle"
+              class="max-w-full"
+              :ui="{ label: 'whitespace-normal' }"
             />
           </div>
         </div>

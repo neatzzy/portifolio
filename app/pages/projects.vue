@@ -47,6 +47,7 @@ useSeoMeta({
             :label="page.links[0]?.label"
             :to="global.meetingLink"
             v-bind="page.links[0]"
+            target="_blank"
           />
           <UButton
             :to="`mailto:${global.email}`"
@@ -72,6 +73,7 @@ useSeoMeta({
           :title="project.title"
           :description="project.description"
           :to="project.url"
+          target="_blank"
           orientation="horizontal"
           variant="naked"
           :reverse="index % 2 === 1"
@@ -88,6 +90,7 @@ useSeoMeta({
           <template #footer>
             <ULink
               :to="project.url"
+              target="_blank"
               class="text-sm text-primary flex items-center"
             >
               {{ t('viewProject') }}

@@ -35,6 +35,8 @@ defineProps<{
         }"
       >
         <UColorModeAvatar
+          :width="144"
+          :height="144"
           class="size-18 ring ring-default ring-offset-3 ring-offset-(--ui-bg)"
           :light="global.picture?.light!"
           :dark="global.picture?.dark!"
@@ -112,6 +114,7 @@ defineProps<{
             variant="ghost"
             class="gap-2"
             :to="global.available ? global.meetingLink : ''"
+            target="_blank"
             :label="global.available ? t('available') : t('unavailable')"
           >
             <template #leading>

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { NuxtError } from '#app'
 
-defineProps({
+const props = defineProps({
   error: {
     type: Object as PropType<NuxtError>,
     required: true
@@ -10,6 +10,10 @@ defineProps({
 
 const { t, locale, locales } = useI18n()
 const localePath = useLocalePath()
+
+const displayError = computed(() => props.error.statusCode === 404
+  ? { statusCode: 404, statusMessage: t('notFoundTitle'), message: t('notFoundDescription') }
+  : props.error)
 
 useHead({
   htmlAttrs: {
@@ -31,7 +35,7 @@ useSeoMeta({
       <UContainer>
         <UPage>
           <UError
-            :error="error"
+            :error="displayError"
             :clear="{ to: localePath('/'), label: t('backHome') }"
           />
         </UPage>
