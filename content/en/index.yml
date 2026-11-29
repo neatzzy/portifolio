@@ -59,6 +59,8 @@ skills:
   - title: Achievements
     items:
       - 3rd place, PMI Student Club Hackathon 2026
+      - Bronze medal, Unballoon Programming Marathon 2026
+      - 11th place in the Federal District, SBC Marathon Subregional 2025
       - Honorable mention, SBC Marathon (Phase Zero)
       - MOS Excel 2016
       - Classic Expert, English
@@ -86,6 +88,6 @@ faq:
     - title: Programming
       questions:
         - label: Do you do competitive programming?
-          content: Yes. I earned an honorable mention in the SBC Marathon (Phase Zero).
+          content: Yes. I won a bronze medal at the Unballoon Programming Marathon 2026, placed 11th in the Federal District at the 2025 SBC Marathon Subregional, and earned an honorable mention in the SBC Marathon Phase Zero.
         - label: What hackathons have you taken part in?
           content: The PMI Student Club Hackathon 2026, where my team (Krill Tech) placed 3rd with SafraScore.
